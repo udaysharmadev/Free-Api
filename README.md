@@ -446,7 +446,7 @@ pie title APIs by Category
 | Apache Superset | API to manage your BI dashboards and data sources on Superset | `apiKey` | Yes | Yes | [Docs](https://superset.apache.org/docs/api) | [Website](https://superset.apache.org/docs/api) |
 | Charity Search | Non-profit charity data | `apiKey` | No | Yes | [Docs](http://charityapi.orghunter.com/) | [Website](http://charityapi.orghunter.com/) |
 | Clearbit Logo | Search for company logos and embed them in your projects | `apiKey` | Yes | Yes | [Docs](https://clearbit.com/docs#logo-api) | [Website](https://clearbit.com/docs#logo-api) |
-| Domainsdb.info | Registered Domain Names Search | No | Yes | Yes | [Docs](https://domainsdb.info/) | [Website](https://domainsdb.info/) |
+| Domainsdb.info | Registered Domain Names Search | `apiKey` | Yes | Yes | [Docs](https://domainsdb.info/) | [Website](https://domainsdb.info/) |
 | Freelancer | Hire freelancers to get work done | `OAuth` | Yes | Yes | [Docs](https://developers.freelancer.com) | [Website](https://developers.freelancer.com) |
 | Gmail | Flexible, RESTful access to the user's inbox | `OAuth` | Yes | Yes | [Docs](https://developers.google.com/gmail/api/) | [Website](https://developers.google.com/gmail/api/) |
 | Google Analytics | Collect, configure and analyze your data to reach the right audience | `OAuth` | Yes | Yes | [Docs](https://developers.google.com/analytics/) | [Website](https://developers.google.com/analytics/) |
@@ -674,7 +674,7 @@ pie title APIs by Category
 | Databricks | Service to manage your databricks account,clusters, notebooks, jobs and workspaces | `apiKey` | Yes | Yes | [Docs](https://docs.databricks.com/dev-tools/api/latest/index.html) | [Website](https://docs.databricks.com/dev-tools/api/latest/index.html) |
 | DigitalOcean Status | Status of all DigitalOcean services | No | Yes | Yes | [Docs](https://status.digitalocean.com/api) | [Website](https://status.digitalocean.com/api) |
 | Docker Hub | Interact with Docker Hub | `apiKey` | Yes | Yes | [Docs](https://docs.docker.com/docker-hub/api/latest/) | [Website](https://docs.docker.com/docker-hub/api/latest/) |
-| DomainDb Info | Domain name search to find all domains containing particular words/phrases/etc | No | Yes | Yes | [Docs](https://api.domainsdb.info/) | [Website](https://api.domainsdb.info/) |
+| DomainDb Info | Domain name search to find all domains containing particular words/phrases/etc | `apiKey` | Yes | Yes | [Docs](https://api.domainsdb.info/) | [Website](https://api.domainsdb.info/) |
 | DownStatus | Real-time status for GitHub, AWS, Discord and 90+ services | No | Yes | Yes | [Docs](https://isitdownstatus.com) | [Website](https://isitdownstatus.com) |
 | ExtendsClass JSON Storage | A simple JSON store API | No | Yes | Yes | [Docs](https://extendsclass.com/json-storage.html) | [Website](https://extendsclass.com/json-storage.html) |
 | GeekFlare | Provide numerous capabilities for important testing and monitoring methods for websites | `apiKey` | Yes | Yes | [Docs](https://apidocs.geekflare.com/docs/geekflare-api) | [Website](https://apidocs.geekflare.com/docs/geekflare-api) |
@@ -728,6 +728,7 @@ pie title APIs by Category
 | Mocky | Mock user defined test JSON for REST API endpoints | No | Yes | Yes | [Docs](https://designer.mocky.io/) | [Website](https://designer.mocky.io/) |
 | MY IP | Get IP address information | No | Yes | Yes | [Docs](https://www.myip.com/api-docs/) | [Website](https://www.myip.com/api-docs/) |
 | Nationalize.io | Estimate the nationality of a first name | No | Yes | Yes | [Docs](https://nationalize.io) | [Website](https://nationalize.io) |
+| NetAPI | Domain data API: search newly registered domains by keyword across 1,500+ TLDs, compromised domain and IP checks, Top 1M ranks and domain lists | No | Yes | Yes | [Docs](https://netapi.com/help/api/) | [Website](https://netapi.com/) |
 | Netlify | Netlify is a hosting service for the programmable web | `OAuth` | Yes | Yes | [Docs](https://docs.netlify.com/api/get-started/) | [Website](https://docs.netlify.com/api/get-started/) |
 | NetworkCalc | Network calculators, including subnets, DNS, binary, and security tools | No | Yes | Yes | [Docs](https://networkcalc.com/api/docs) | [Website](https://networkcalc.com/api/docs) |
 | npm Registry | Query information about your favorite Node.js libraries programatically | No | Yes | Yes | [Docs](https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md) | [Website](https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md) |

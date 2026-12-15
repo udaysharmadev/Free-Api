@@ -1100,6 +1100,7 @@ pie title APIs by Category
 | Tebex | Tebex API for information about game purchases | `X-Mashape-Key` | Yes | Yes | [Docs](https://docs.tebex.io/plugin/) | [Website](https://docs.tebex.io/plugin/) |
 | TETR.IO | TETR.IO Tetra Channel API | No | Yes | Yes | [Docs](https://tetr.io/about/api/) | [Website](https://tetr.io/about/api/) |
 | Tronald Dump | The dumbest things Donald Trump has ever said | No | Yes | Yes | [Docs](https://www.tronalddump.io/) | [Website](https://www.tronalddump.io/) |
+| TypeMatchup | Find Pokémon by name or type and retrieve their types and generation | No | Yes | Yes | [Docs](https://www.typematchup.org/openapi.json) | [Website](https://www.typematchup.org/) |
 | Universalis | Final Fantasy XIV market board data | No | Yes | Yes | [Docs](https://universalis.app/docs/index.html) | [Website](https://universalis.app/docs/index.html) |
 | Valorant (non-official) | An extensive API containing data of most Valorant in-game items, assets and more | No | Yes | Yes | [Docs](https://valorant-api.com) | [Website](https://valorant-api.com) |
 | Warface (non-official) | Official API proxy with better data structure and more features | No | Yes | Yes | [Docs](https://api.wfstats.cf) | [Website](https://api.wfstats.cf) |
